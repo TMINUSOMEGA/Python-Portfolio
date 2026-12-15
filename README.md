@@ -1,21 +1,39 @@
 # Python Portfolio
 
-Selected Python work from my local workbench, organized as small runnable projects and algorithm practice.
+A collection of Python learning work, practice exercises, sample data, and small projects from my programming studies.
 
-## Projects
+## Repository contents
 
-- [7×7 Skyscrapers Solver](projects/skyscrapers_7x7/README.md) — constraint propagation and backtracking for a visibility puzzle.
-- [Shopping Cart and Discounts](projects/shopping_cart_discounts/README.md) — an object-oriented shopping cart with percentage, fixed-amount, and tiered discounts.
+- **[WorkbenchPython](WorkbenchPython/)** — Python practice scripts, two small personal learning projects, the BabyNames sample dataset (226 data files), and supporting text data.
+- **[WorkbenchPython README](WorkbenchPython/README.md)** — explains the exercise collection, sample data, completion limitations, and excluded materials.
 
-These are learning projects and challenge solutions. Prompts and exercise contexts are not presented as original work. Dependencies are limited to the Python standard library.
+## What I am practicing
 
-## Run the tests
+- Python fundamentals, variables, conditions, loops, and functions
+- Strings, lists, dictionaries, and file processing
+- Object-oriented programming and class design
+- Algorithms, problem-solving, and challenge exercises
+- Working with structured sample data
 
-Use Python 3.10 or newer:
+## Running the scripts
 
-    python -m unittest discover -s projects
+The scripts are independent exercises, not one combined application. From the repository root, run an individual script with Python:
 
-## Source selection
+```bash
+python WorkbenchPython/<script_name>.py
+```
 
-The source folder contained a virtual environment, scratch notes, textbook-style exercises, trainer-labeled work, incomplete exercises, and a Selenium example with personal contact details. Those files are not included. The original workbench remains unchanged.
+Some exercises use supporting files or expect a particular working directory. Read the comments and file paths before running them. Use Python 3 where possible; individual exercises may have different requirements.
 
+## Data and responsible use
+
+The `BabyNames/` files are aggregated sample/test data containing name counts by year and gender. The collection does not contain individual-level records. Trainer-provided materials, virtual environments, Selenium examples, caches, checkpoints, and files with sensitive or inappropriate content are excluded.
+
+## Important notes
+
+This repository is a learning portfolio. Exercises have different completion statuses and have not all been tested as a collection. Some are practice attempts or unfinished exercises; inclusion does not mean every script is production-ready or fully working.
+
+## Documentation
+
+- [Python documentation](https://docs.python.org/3/)
+- [Python tutorial](https://docs.python.org/3/tutorial/)
